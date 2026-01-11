@@ -1,0 +1,113 @@
+import { motion } from "framer-motion";
+import { useInView } from "framer-motion";
+import { useRef } from "react";
+import { Linkedin, Mail } from "lucide-react";
+import team1 from "@/assets/team-1.jpg";
+import team2 from "@/assets/team-2.jpg";
+import team3 from "@/assets/team-3.jpg";
+
+const teamMembers = [
+  {
+    name: "Dr. Ricardo Mariani",
+    role: "Sócio Fundador",
+    specialty: "Direito Empresarial",
+    image: team1,
+  },
+  {
+    name: "Dra. Ana Carolina Silva",
+    role: "Sócia",
+    specialty: "Direito Civil e Família",
+    image: team2,
+  },
+  {
+    name: "Dr. Felipe Oliveira",
+    role: "Advogado Associado",
+    specialty: "Direito Trabalhista",
+    image: team3,
+  },
+];
+
+const TeamSection = () => {
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true, margin: "-100px" });
+
+  return (
+    <section id="equipe" className="section-padding bg-cream overflow-hidden">
+      <div className="container-premium" ref={ref}>
+        {/* Header */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-16"
+        >
+          <span className="text-accent uppercase tracking-[0.3em] text-sm font-medium">
+            Nossa Equipe
+          </span>
+          <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-foreground mt-4 leading-tight">
+            Conheça Nossos <span className="italic">Advogados</span>
+          </h2>
+          <p className="text-muted-foreground mt-4 max-w-2xl mx-auto">
+            Uma equipe de profissionais dedicados e altamente qualificados, prontos para defender seus interesses com excelência.
+          </p>
+        </motion.div>
+
+        {/* Team Grid */}
+        <div className="grid md:grid-cols-3 gap-8 lg:gap-12">
+          {teamMembers.map((member, index) => (
+            <motion.div
+              key={index}
+              initial={{ opacity: 0, y: 30 }}
+              animate={isInView ? { opacity: 1, y: 0 } : {}}
+              transition={{ duration: 0.6, delay: 0.1 * index }}
+              className="group"
+            >
+              {/* Image Container */}
+              <div className="relative overflow-hidden rounded-lg mb-6">
+                <img
+                  src={member.image}
+                  alt={member.name}
+                  className="w-full aspect-[3/4] object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                />
+                {/* Overlay on hover */}
+                <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/60 transition-all duration-500 flex items-center justify-center">
+                  <div className="flex gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <a
+                      href="#"
+                      className="w-10 h-10 bg-accent rounded-full flex items-center justify-center hover:bg-accent/80 transition-colors"
+                    >
+                      <Linkedin className="w-5 h-5 text-primary" />
+                    </a>
+                    <a
+                      href="#"
+                      className="w-10 h-10 bg-accent rounded-full flex items-center justify-center hover:bg-accent/80 transition-colors"
+                    >
+                      <Mail className="w-5 h-5 text-primary" />
+                    </a>
+                  </div>
+                </div>
+                {/* Gold accent line */}
+                <div className="absolute bottom-0 left-0 h-1 bg-accent w-0 group-hover:w-full transition-all duration-500" />
+              </div>
+
+              {/* Info */}
+              <div className="text-center">
+                <h3 className="font-serif text-xl text-foreground mb-1">
+                  {member.name}
+                </h3>
+                <p className="text-accent font-medium text-sm mb-1">
+                  {member.role}
+                </p>
+                <p className="text-muted-foreground text-sm italic">
+                  {member.specialty}
+                </p>
+              </div>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default TeamSection;
