@@ -27,13 +27,13 @@ const QuoteSection = () => {
               <div className="w-16 h-16 rounded-full overflow-hidden border-2 border-accent">
                 <img
                   src={team1}
-                  alt="Dr. Ricardo Mariani"
+                  alt="Dr. André Mariani"
                   className="w-full h-full object-cover"
                 />
               </div>
               <div>
                 <p className="text-primary-foreground font-semibold">
-                  Dr. Ricardo Mariani
+                  Dr. André Mariani
                 </p>
                 <p className="text-primary-foreground/60 text-sm">
                   Sócio Fundador

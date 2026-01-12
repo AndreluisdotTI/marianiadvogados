@@ -1,8 +1,15 @@
 import { motion } from "framer-motion";
 import { Phone, Mail, MapPin, Instagram, Linkedin, Facebook } from "lucide-react";
 import { Button } from "./ui/button";
+import logoMariani from "@/assets/logo-mariani.png";
 
 const Footer = () => {
+  const socialLinks = [
+    { Icon: Instagram, href: "https://www.instagram.com/marianiadvogados/" },
+    { Icon: Linkedin, href: "#" },
+    { Icon: Facebook, href: "#" },
+  ];
+
   return (
     <footer id="contato" className="bg-primary">
       {/* CTA Section */}
@@ -26,7 +33,7 @@ const Footer = () => {
             </Button>
             <Button variant="heroOutline" size="xl">
               <Phone className="w-5 h-5" />
-              (11) 99999-9999
+              (61) 99229-2194
             </Button>
           </div>
         </motion.div>
@@ -37,23 +44,20 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Brand */}
           <div className="lg:col-span-2">
-            <div className="flex items-center gap-2 mb-6">
-              <span className="font-serif text-2xl font-bold text-primary-foreground">
-                Mariani
-              </span>
-              <span className="text-accent font-serif text-sm tracking-widest uppercase">
-                Advogados
-              </span>
+            <div className="mb-6">
+              <img src={logoMariani} alt="Mariani Advogados" className="h-14" />
             </div>
             <p className="text-primary-foreground/70 mb-6 max-w-md leading-relaxed">
               Mais de uma década de excelência jurídica, defendendo seus direitos
               com ética, comprometimento e resultados extraordinários.
             </p>
             <div className="flex gap-4">
-              {[Instagram, Linkedin, Facebook].map((Icon, index) => (
+              {socialLinks.map(({ Icon, href }, index) => (
                 <a
                   key={index}
-                  href="#"
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-10 h-10 bg-primary-foreground/10 rounded-full flex items-center justify-center hover:bg-accent transition-colors group"
                 >
                   <Icon className="w-5 h-5 text-primary-foreground group-hover:text-primary transition-colors" />
@@ -92,27 +96,27 @@ const Footer = () => {
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
                 <span className="text-primary-foreground/70 text-sm">
-                  Av. Paulista, 1234 - 15º andar
+                  Quadra 10, Etapa A, 41 - Sala 103
                   <br />
-                  São Paulo - SP
+                  Valparaíso de Goiás - GO, 72876-030
                 </span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-accent flex-shrink-0" />
                 <a
-                  href="tel:+5511999999999"
+                  href="tel:+5561992292194"
                   className="text-primary-foreground/70 hover:text-accent transition-colors text-sm"
                 >
-                  (11) 99999-9999
+                  (61) 99229-2194
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-accent flex-shrink-0" />
                 <a
-                  href="mailto:contato@mariani.adv.br"
+                  href="mailto:contato@marianiadvogados.com"
                   className="text-primary-foreground/70 hover:text-accent transition-colors text-sm"
                 >
-                  contato@mariani.adv.br
+                  contato@marianiadvogados.com
                 </a>
               </li>
             </ul>
