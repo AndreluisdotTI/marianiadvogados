@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { Scale, Shield, Award, Users } from "lucide-react";
-import officeImage from "@/assets/office-2.jpg";
+import officeImage from "@/assets/office-3.jpg";
 
 const AboutSection = () => {
   const ref = useRef(null);
