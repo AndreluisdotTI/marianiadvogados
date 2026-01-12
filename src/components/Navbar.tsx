@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Phone } from "lucide-react";
 import { Button } from "./ui/button";
+import logoMariani from "@/assets/logo-mariani.png";
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -36,13 +37,8 @@ const Navbar = () => {
     >
       <div className="container-premium flex items-center justify-between">
         {/* Logo */}
-        <a href="#hero" className="flex items-center gap-2">
-          <span className="font-serif text-2xl font-bold text-primary-foreground">
-            Mariani
-          </span>
-          <span className="text-gold font-serif text-sm tracking-widest uppercase">
-            Advogados
-          </span>
+        <a href="#hero" className="flex items-center">
+          <img src={logoMariani} alt="Mariani Advogados" className="h-12 md:h-14" />
         </a>
 
         {/* Desktop Navigation */}
@@ -61,11 +57,11 @@ const Navbar = () => {
         {/* CTA Button */}
         <div className="hidden lg:flex items-center gap-4">
           <a
-            href="tel:+5511999999999"
+            href="tel:+5561992292194"
             className="flex items-center gap-2 text-accent text-sm font-medium"
           >
             <Phone className="w-4 h-4" />
-            (11) 99999-9999
+            (61) 99229-2194
           </a>
           <Button variant="hero" size="default">
             Agende uma Consulta
