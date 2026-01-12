@@ -8,9 +8,9 @@ import team3 from "@/assets/team-3.jpg";
 
 const teamMembers = [
   {
-    name: "Dr. Ricardo Mariani",
+    name: "Dr. André Mariani",
     role: "Sócio Fundador",
-    specialty: "Direito Empresarial",
+    specialty: "Direito Imobiliário",
     image: team1,
   },
   {
