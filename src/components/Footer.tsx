@@ -45,7 +45,7 @@ const Footer = () => {
           {/* Brand */}
           <div className="lg:col-span-2">
             <div className="mb-6">
-              <img src={logoMariani} alt="Mariani Advogados" className="h-20" />
+              <img src={logoMariani} alt="Mariani Advogados" className="h-28" />
             </div>
             <p className="text-primary-foreground/70 mb-6 max-w-md leading-relaxed">
               Mais de uma década de excelência jurídica, defendendo seus direitos

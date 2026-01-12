@@ -38,7 +38,7 @@ const Navbar = () => {
       <div className="container-premium flex items-center justify-between">
         {/* Logo */}
         <a href="#hero" className="flex items-center">
-          <img src={logoMariani} alt="Mariani Advogados" className="h-16 md:h-20" />
+          <img src={logoMariani} alt="Mariani Advogados" className="h-20 md:h-28" />
         </a>
 
         {/* Desktop Navigation */}
