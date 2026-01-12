@@ -12,14 +12,14 @@ const Footer = () => {
 
   return (
     <footer id="contato" className="bg-primary">
-      {/* CTA Section */}
+      {/* CTA Section with Map */}
       <div className="container-premium py-20 border-b border-primary-foreground/10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center max-w-3xl mx-auto"
+          className="text-center max-w-3xl mx-auto mb-12"
         >
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-primary-foreground mb-6 leading-tight">
             Entre em <span className="italic text-accent">Contato</span> Hoje
@@ -36,6 +36,27 @@ const Footer = () => {
               (61) 99229-2194
             </Button>
           </div>
+        </motion.div>
+
+        {/* Google Maps */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          className="w-full rounded-lg overflow-hidden shadow-elegant"
+        >
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3838.7036833731837!2d-47.98261!3d-16.0644!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935a331e5e7c8a9f%3A0x123456789!2sQuadra%2010%2C%20Etapa%20A%2C%2041%20-%20Sala%20103%2C%20Valpara%C3%ADso%20de%20Goi%C3%A1s%20-%20GO%2C%2072876-030!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+            width="100%"
+            height="350"
+            style={{ border: 0 }}
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            title="Localização Mariani Advogados"
+            className="grayscale hover:grayscale-0 transition-all duration-500"
+          />
         </motion.div>
       </div>
 
