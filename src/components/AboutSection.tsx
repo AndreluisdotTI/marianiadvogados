@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { Scale, Shield, Award, Users } from "lucide-react";
-import lawyerWoman from "@/assets/lawyer-woman.jpg";
+import officeImage from "@/assets/office.jpg";
 
 const AboutSection = () => {
   const ref = useRef(null);
@@ -28,8 +28,8 @@ const AboutSection = () => {
           >
             <div className="relative">
               <img
-                src={lawyerWoman}
-                alt="Advogada Mariani Advogados"
+                src={officeImage}
+                alt="Escritório Mariani Advogados"
                 className="w-full h-[500px] lg:h-[600px] object-cover rounded-lg shadow-elegant"
               />
               {/* Experience Badge */}
