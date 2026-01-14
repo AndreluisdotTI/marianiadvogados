@@ -2,28 +2,28 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { Linkedin, Mail } from "lucide-react";
-import team1 from "@/assets/team-1.jpg";
-import team2 from "@/assets/team-2.jpg";
-import team3 from "@/assets/team-3.jpg";
+import andreMariani from "@/assets/andre-mariani.jpg";
+import robson from "@/assets/robson.jpg";
+import pedro from "@/assets/pedro.jpg";
 
 const teamMembers = [
   {
-    name: "Dr. André Mariani",
+    name: "Dr. André Sampaio Mariani",
     role: "Sócio Fundador",
-    specialty: "Direito Imobiliário",
-    image: team1,
+    specialty: "OAB/DF 45.514",
+    image: andreMariani,
   },
   {
-    name: "Dra. Ana Carolina Silva",
-    role: "Sócia",
-    specialty: "Direito Civil e Família",
-    image: team2,
+    name: "Robson Sousa Gonçalves Cordeiro",
+    role: "Sócio - OAB/DF 84.299",
+    specialty: "Direito Tributário e Imobiliário",
+    image: robson,
   },
   {
-    name: "Dr. Felipe Oliveira",
-    role: "Advogado Associado",
-    specialty: "Direito Trabalhista",
-    image: team3,
+    name: "Pedro Barbosa",
+    role: "OAB/DF nº 74.698",
+    specialty: "Especialista em Processo Civil",
+    image: pedro,
   },
 ];
 
