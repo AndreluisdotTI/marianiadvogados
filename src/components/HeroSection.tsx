@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { ArrowDown } from "lucide-react";
 import { Button } from "./ui/button";
 import heroImage from "@/assets/city-skyline.jpg";
-import logoMariani from "@/assets/logo-mariani.png";
 
 const HeroSection = () => {
   const whatsappNumber = "5561995231195";
@@ -24,7 +23,7 @@ const HeroSection = () => {
         <div className="absolute inset-0 bg-primary/70" />
       </div>
 
-      {/* Content - Minimalist centered logo */}
+      {/* Content - Minimalist centered text */}
       <div className="relative z-10 container-premium text-center py-32 lg:py-0">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -32,40 +31,50 @@ const HeroSection = () => {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="flex flex-col items-center justify-center"
         >
-          {/* Logo centralizada */}
-          <motion.img
-            src={logoMariani}
-            alt="Mariani Advogados"
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 1, delay: 0.3 }}
-            className="h-32 md:h-40 lg:h-48 mb-8"
-          />
+          {/* Título principal */}
+          <motion.h1
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.6, delay: 0.4 }}
+            className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-primary-foreground leading-tight mb-6"
+          >
+            Advocacia Especializada
+          </motion.h1>
 
           {/* Linha decorativa */}
           <motion.div
             initial={{ scaleX: 0 }}
             animate={{ scaleX: 1 }}
             transition={{ duration: 0.8, delay: 0.6 }}
-            className="w-48 md:w-64 h-[2px] bg-primary-foreground/80 mb-8"
+            className="w-48 md:w-64 h-[2px] bg-primary-foreground/80 mb-6"
           />
 
-          {/* Subtítulo minimalista */}
+          {/* Subtítulo */}
           <motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.8 }}
-            className="text-primary-foreground/90 text-lg md:text-xl tracking-[0.2em] uppercase font-light"
+            className="text-primary-foreground/90 text-lg md:text-xl max-w-2xl mx-auto font-light leading-relaxed mb-4"
           >
-            Advocacia Especializada
+            Defendendo seus direitos com ética, comprometimento e resultados extraordinários
           </motion.p>
 
-          {/* CTA Buttons - aparece após scroll ou hover */}
+          {/* Áreas de atuação */}
+          <motion.p
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.6, delay: 1.0 }}
+            className="text-primary-foreground/70 text-sm md:text-base tracking-[0.15em] uppercase"
+          >
+            Direito Tributário • Imobiliário • Civil • Trabalhista
+          </motion.p>
+
+          {/* CTA Button */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 1.2 }}
-            className="flex flex-col sm:flex-row gap-4 justify-center items-center mt-16"
+            className="flex flex-col sm:flex-row gap-4 justify-center items-center mt-12"
           >
             <a
               href={`https://wa.me/${whatsappNumber}?text=${whatsappMessage}`}
