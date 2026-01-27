@@ -16,7 +16,7 @@ const AboutSection = () => {
   ];
 
   return (
-    <section id="sobre" className="section-padding bg-cream overflow-hidden">
+    <section id="sobre" className="section-padding bg-primary overflow-hidden">
       <div className="container-premium">
         <div ref={ref} className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Image Side */}
@@ -59,17 +59,17 @@ const AboutSection = () => {
             <span className="text-accent uppercase tracking-[0.3em] text-sm font-medium">
               Sobre Nós
             </span>
-            <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-foreground mt-4 mb-6 leading-tight">
+            <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-primary-foreground mt-4 mb-6 leading-tight">
               Tradição e <span className="italic text-accent">Inovação</span> a
               Serviço da <span className="italic">Justiça</span>
             </h2>
-            <p className="text-muted-foreground leading-relaxed mb-8">
+            <p className="text-primary-foreground/80 leading-relaxed mb-8">
               O escritório Mariani Advogados nasceu do compromisso inabalável com a
               excelência jurídica. Há mais de uma década, construímos uma
               reputação sólida baseada em ética, transparência e resultados
               concretos para nossos clientes.
             </p>
-            <p className="text-muted-foreground leading-relaxed mb-10">
+            <p className="text-primary-foreground/80 leading-relaxed mb-10">
               Nossa equipe de advogados altamente qualificados combina
               conhecimento técnico aprofundado com uma abordagem humanizada,
               garantindo que cada cliente receba a atenção e dedicação que merece.
@@ -85,10 +85,10 @@ const AboutSection = () => {
                   transition={{ duration: 0.5, delay: 0.4 + index * 0.1 }}
                   className="flex items-center gap-4"
                 >
-                  <div className="flex-shrink-0 w-12 h-12 bg-primary rounded-lg flex items-center justify-center">
+                  <div className="flex-shrink-0 w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center">
                     <benefit.icon className="w-5 h-5 text-accent" />
                   </div>
-                  <span className="text-foreground text-sm font-medium">
+                  <span className="text-primary-foreground text-sm font-medium">
                     {benefit.text}
                   </span>
                 </motion.div>

@@ -32,7 +32,7 @@ const TeamSection = () => {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section id="equipe" className="section-padding bg-cream overflow-hidden">
+    <section id="equipe" className="section-padding bg-primary overflow-hidden">
       <div className="container-premium" ref={ref}>
         {/* Header */}
         <motion.div
@@ -44,10 +44,10 @@ const TeamSection = () => {
           <span className="text-accent uppercase tracking-[0.3em] text-sm font-medium">
             Nossa Equipe
           </span>
-          <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-foreground mt-4 leading-tight">
+          <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-primary-foreground mt-4 leading-tight">
             Conheça Nossos <span className="italic">Advogados</span>
           </h2>
-          <p className="text-muted-foreground mt-4 max-w-2xl mx-auto">
+          <p className="text-primary-foreground/70 mt-4 max-w-2xl mx-auto">
             Uma equipe de profissionais dedicados e altamente qualificados, prontos para defender seus interesses com excelência.
           </p>
         </motion.div>
@@ -92,13 +92,13 @@ const TeamSection = () => {
 
               {/* Info */}
               <div className="text-center">
-                <h3 className="font-serif text-xl text-foreground mb-1">
+                <h3 className="font-serif text-xl text-primary-foreground mb-1">
                   {member.name}
                 </h3>
                 <p className="text-accent font-medium text-sm mb-1">
                   {member.role}
                 </p>
-                <p className="text-muted-foreground text-sm italic">
+                <p className="text-primary-foreground/60 text-sm italic">
                   {member.specialty}
                 </p>
               </div>

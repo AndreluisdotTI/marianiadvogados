@@ -43,7 +43,7 @@ const StatsSection = () => {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section className="py-16 bg-cream overflow-hidden">
+    <section className="py-16 bg-primary/90 overflow-hidden">
       <div className="container-premium" ref={ref}>
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -59,10 +59,10 @@ const StatsSection = () => {
               transition={{ duration: 0.6, delay: 0.1 * index }}
               className="text-center"
             >
-              <div className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-gradient-gold mb-2">
+              <div className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-accent mb-2">
                 <CountUp end={stat.value} suffix={stat.suffix} isInView={isInView} />
               </div>
-              <p className="text-muted-foreground text-sm md:text-base uppercase tracking-wider">
+              <p className="text-primary-foreground/70 text-sm md:text-base uppercase tracking-wider">
                 {stat.label}
               </p>
             </motion.div>
@@ -74,9 +74,9 @@ const StatsSection = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.5 }}
-          className="mt-16 pt-12 border-t border-border"
+          className="mt-16 pt-12 border-t border-primary-foreground/10"
         >
-          <p className="text-center text-muted-foreground text-sm uppercase tracking-widest mb-8">
+          <p className="text-center text-primary-foreground/60 text-sm uppercase tracking-widest mb-8">
             Reconhecimentos e Certificações
           </p>
           <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16">
