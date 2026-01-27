@@ -28,13 +28,25 @@ const Footer = () => {
             Agende uma consulta gratuita e descubra como podemos ajudar a defender seus direitos com excelência.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button variant="hero" size="xl">
-              Agende sua Consulta Gratuita
-            </Button>
-            <Button variant="heroOutline" size="xl">
-              <Phone className="w-5 h-5" />
-              (61) 99229-2194
-            </Button>
+            <a
+              href="https://wa.me/5561995231195?text=Olá! Gostaria de agendar uma consulta."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Button variant="hero" size="xl">
+                Agende sua Consulta Gratuita
+              </Button>
+            </a>
+            <a
+              href="https://wa.me/5561995231195"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Button variant="heroOutline" size="xl">
+                <Phone className="w-5 h-5" />
+                (61) 99523-1195
+              </Button>
+            </a>
           </div>
         </motion.div>
 
@@ -125,10 +137,12 @@ const Footer = () => {
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-accent flex-shrink-0" />
                 <a
-                  href="tel:+5561992292194"
+                  href="https://wa.me/5561995231195"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-primary-foreground/70 hover:text-accent transition-colors text-sm"
                 >
-                  (61) 99229-2194
+                  (61) 99523-1195
                 </a>
               </li>
               <li className="flex items-center gap-3">
