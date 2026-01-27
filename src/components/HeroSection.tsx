@@ -1,9 +1,12 @@
 import { motion } from "framer-motion";
 import { ArrowDown } from "lucide-react";
 import { Button } from "./ui/button";
-import heroImage from "@/assets/hero-lawyer.jpg";
+import heroImage from "@/assets/corporate-office.jpg";
 
 const HeroSection = () => {
+  const whatsappNumber = "5561995231195";
+  const whatsappMessage = encodeURIComponent("Olá! Gostaria de agendar uma consulta.");
+
   return (
     <section
       id="hero"
@@ -13,7 +16,7 @@ const HeroSection = () => {
       <div className="absolute inset-0">
         <img
           src={heroImage}
-          alt="Mariani Advogados"
+          alt="Escritório de Advocacia"
           className="w-full h-full object-cover"
         />
         {/* Stronger Overlay for better text readability */}
@@ -41,11 +44,11 @@ const HeroSection = () => {
 
           {/* Main Heading */}
           <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-primary-foreground leading-tight mb-8 drop-shadow-lg">
-            Mariani Advogados:
+            Advocacia Especializada
             <br />
-            <span className="italic text-accent">A Voz da Justiça</span>
+            <span className="italic text-accent">Comprometida</span> com
             <br />
-            em Seus Desafios
+            Seus Direitos
           </h1>
 
           {/* Subtitle */}
@@ -66,12 +69,20 @@ const HeroSection = () => {
             transition={{ duration: 0.6, delay: 0.8 }}
             className="flex flex-col sm:flex-row gap-4 justify-center items-center"
           >
-            <Button variant="hero" size="xl">
-              Agende sua Consulta Gratuita
-            </Button>
-            <Button variant="heroOutline" size="xl">
-              Conheça Nosso Trabalho
-            </Button>
+            <a
+              href={`https://wa.me/${whatsappNumber}?text=${whatsappMessage}`}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Button variant="hero" size="xl">
+                Agende sua Consulta Gratuita
+              </Button>
+            </a>
+            <a href="#sobre">
+              <Button variant="heroOutline" size="xl">
+                Conheça Nosso Trabalho
+              </Button>
+            </a>
           </motion.div>
         </motion.div>
       </div>

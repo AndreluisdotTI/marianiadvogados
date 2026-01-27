@@ -57,15 +57,23 @@ const Navbar = () => {
         {/* CTA Button */}
         <div className="hidden lg:flex items-center gap-4">
           <a
-            href="tel:+5561992292194"
+            href="https://wa.me/5561995231195"
+            target="_blank"
+            rel="noopener noreferrer"
             className="flex items-center gap-2 text-accent text-sm font-medium"
           >
             <Phone className="w-4 h-4" />
-            (61) 99229-2194
+            (61) 99523-1195
           </a>
-          <Button variant="hero" size="default">
-            Agende uma Consulta
-          </Button>
+          <a
+            href="https://wa.me/5561995231195?text=Olá! Gostaria de agendar uma consulta."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Button variant="hero" size="default">
+              Agende uma Consulta
+            </Button>
+          </a>
         </div>
 
         {/* Mobile Menu Button */}
@@ -97,9 +105,16 @@ const Navbar = () => {
                   {link.name}
                 </a>
               ))}
-              <Button variant="hero" size="lg" className="mt-4">
-                Agende uma Consulta
-              </Button>
+              <a
+                href="https://wa.me/5561995231195?text=Olá! Gostaria de agendar uma consulta."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full"
+              >
+                <Button variant="hero" size="lg" className="mt-4 w-full">
+                  Agende uma Consulta
+                </Button>
+              </a>
             </div>
           </motion.div>
         )}
