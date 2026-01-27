@@ -59,16 +59,6 @@ const HeroSection = () => {
             Defendendo seus direitos com ética, comprometimento e resultados extraordinários
           </motion.p>
 
-          {/* Áreas de atuação */}
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.6, delay: 1.0 }}
-            className="text-primary-foreground/70 text-sm md:text-base tracking-[0.15em] uppercase"
-          >
-            Direito Tributário • Imobiliário • Civil • Trabalhista
-          </motion.p>
-
           {/* CTA Button */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
