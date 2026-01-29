@@ -20,8 +20,8 @@ const teamMembers = [
     image: robson,
   },
   {
-    name: "Pedro Barbosa",
-    role: "OAB/DF nº 74.698",
+    name: "Pedro Gabriel Barbosa da Silva",
+    role: "Sócio - OAB/DF 74.698",
     specialty: "Especialista em Processo Civil",
     image: pedro,
   },
