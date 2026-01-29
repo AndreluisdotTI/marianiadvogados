@@ -21,6 +21,7 @@ const Navbar = () => {
     { name: "Sobre", href: "#sobre" },
     { name: "Áreas de Atuação", href: "#areas" },
     { name: "Equipe", href: "#equipe" },
+    { name: "FAQ", href: "#faq" },
     { name: "Contato", href: "#contato" },
   ];
 

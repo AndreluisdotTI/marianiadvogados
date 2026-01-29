@@ -105,11 +105,11 @@ const Footer = () => {
               Links Rápidos
             </h4>
             <ul className="space-y-3">
-              {["Início", "Sobre", "Áreas de Atuação", "Equipe", "Contato"].map(
+              {["Início", "Sobre", "Como Atuamos", "Áreas de Atuação", "Diferenciais", "Equipe", "FAQ", "Artigos", "Contato"].map(
                 (link, index) => (
                   <li key={index}>
                     <a
-                      href={`#${link.toLowerCase().replace(" ", "-")}`}
+                      href={`#${link.toLowerCase().replace(/ /g, "-").normalize("NFD").replace(/[\u0300-\u036f]/g, "")}`}
                       className="text-primary-foreground/70 hover:text-accent transition-colors text-sm"
                     >
                       {link}
