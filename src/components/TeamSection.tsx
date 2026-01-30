@@ -5,6 +5,9 @@ import { Linkedin, Mail } from "lucide-react";
 import andreMariani from "@/assets/andre-mariani.jpg";
 import robson from "@/assets/robson.jpg";
 import pedro from "@/assets/pedro.jpg";
+import lucas from "@/assets/lucas.png";
+import lazaro from "@/assets/lazaro.png";
+import adriano from "@/assets/adriano.png";
 
 const teamMembers = [
   {
@@ -24,6 +27,24 @@ const teamMembers = [
     role: "Sócio - OAB/DF 74.698",
     specialty: "Especialista em Processo Civil",
     image: pedro,
+  },
+  {
+    name: "Lucas Cunha Gazineu",
+    role: "Sócio - OAB/DF 45.283",
+    specialty: "",
+    image: lucas,
+  },
+  {
+    name: "Lázaro de Sousa Carvalho",
+    role: "Advogado Associado - OAB/DF 72.556",
+    specialty: "",
+    image: lazaro,
+  },
+  {
+    name: "Adriano Firmino da Silva",
+    role: "Advogado Associado - OAB/DF 71.301 | OAB/GO 70.005",
+    specialty: "",
+    image: adriano,
   },
 ];
 
