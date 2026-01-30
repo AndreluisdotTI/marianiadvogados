@@ -44,7 +44,7 @@ const teamMembers = [
   {
     name: "Adriano Firmino da Silva",
     role: "Advogado Associado - OAB/DF 71.301 | OAB/GO 70.005",
-    specialty: "Pós-graduado em Direito do Trabalho e Processo do Trabalho",
+    specialty: "Direito de família e condominial",
     image: adriano,
   },
   {
