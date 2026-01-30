@@ -32,19 +32,19 @@ const teamMembers = [
   {
     name: "Lucas Cunha Gazineu",
     role: "Sócio - OAB/DF 45.283",
-    specialty: "",
+    specialty: "Pós-graduado em Direito do Trabalho e Processo do Trabalho",
     image: lucas,
   },
   {
     name: "Lázaro de Sousa Carvalho",
     role: "Advogado Associado - OAB/DF 72.556",
-    specialty: "",
+    specialty: "Pós-graduando em Prática Penal Avançada",
     image: lazaro,
   },
   {
     name: "Adriano Firmino da Silva",
     role: "Advogado Associado - OAB/DF 71.301 | OAB/GO 70.005",
-    specialty: "",
+    specialty: "Pós-graduado em Direito do Trabalho e Processo do Trabalho",
     image: adriano,
   },
   {
