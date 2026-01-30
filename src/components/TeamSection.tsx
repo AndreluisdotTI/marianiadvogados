@@ -32,7 +32,7 @@ const teamMembers = [
   {
     name: "Lucas Cunha Gazineu",
     role: "Sócio - OAB/DF 45.283",
-    specialty: "Direito de família e condominial",
+    specialty: "Pós-graduado em Direito do Trabalho e Processo do Trabalho",
     image: lucas,
   },
   {
