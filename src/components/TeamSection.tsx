@@ -8,6 +8,7 @@ import pedro from "@/assets/pedro.jpg";
 import lucas from "@/assets/lucas.png";
 import lazaro from "@/assets/lazaro.png";
 import adriano from "@/assets/adriano.png";
+import rebecca from "@/assets/rebecca.png";
 
 const teamMembers = [
   {
@@ -45,6 +46,12 @@ const teamMembers = [
     role: "Advogado Associado - OAB/DF 71.301 | OAB/GO 70.005",
     specialty: "",
     image: adriano,
+  },
+  {
+    name: "Rebecca Ferreira Arantes Miquet Mattioli",
+    role: "Gestora Administrativa",
+    specialty: "",
+    image: rebecca,
   },
 ];
 
