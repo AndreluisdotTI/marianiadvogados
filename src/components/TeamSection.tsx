@@ -51,7 +51,7 @@ const teamMembers = [
     name: "Rebecca Ferreira Arantes Miquet Mattioli",
     role: "Gestora Administrativa",
     specialty: "",
-    image: rebecca,
+    image: rebecaAsset.url,
   },
 ];
 
