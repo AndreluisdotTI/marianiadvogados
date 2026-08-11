@@ -8,7 +8,7 @@ import pedro from "@/assets/pedro.jpg";
 import lucas from "@/assets/lucas.png";
 import lazaro from "@/assets/lazaro.png";
 import adriano from "@/assets/adriano.png";
-import rebecaAsset from "@/assets/rebeca.jpg.asset.json";
+import rebecaImg from "@/assets/rebeca.jpg";
 
 const teamMembers = [
   {
@@ -51,7 +51,7 @@ const teamMembers = [
     name: "Rebecca Ferreira Arantes Miquet Mattioli",
     role: "Gestora Administrativa",
     specialty: "",
-    image: rebecaAsset.url,
+    image: rebecaImg,
   },
 ];
 
