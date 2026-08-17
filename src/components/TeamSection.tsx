@@ -9,6 +9,7 @@ import lucas from "@/assets/lucas.png";
 import lazaro from "@/assets/lazaro.png";
 import adriano from "@/assets/adriano.png";
 import rebecaImg from "@/assets/rebeca.jpg";
+import thalles from "@/assets/thalles.jpg";
 
 const teamMembers = [
   {
@@ -46,6 +47,12 @@ const teamMembers = [
     role: "Advogado Associado - OAB/DF 71.301 | OAB/GO 70.005",
     specialty: "Direito de família e condominial",
     image: adriano,
+  },
+  {
+    name: "Thalles Moreira Silva",
+    role: "Advogado Associado - OAB/DF 88.616",
+    specialty: "Especialista em Direito Penal e Processo Penal",
+    image: thalles,
   },
   {
     name: "Rebecca Ferreira Arantes Miquet Mattioli",
