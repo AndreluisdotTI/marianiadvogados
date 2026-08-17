@@ -49,6 +49,12 @@ const teamMembers = [
     image: adriano,
   },
   {
+    name: "Thalles Moreira Silva",
+    role: "Advogado Associado - OAB/DF 88.616",
+    specialty: "Especialista em Direito Penal e Processo Penal",
+    image: thalles,
+  },
+  {
     name: "Rebecca Ferreira Arantes Miquet Mattioli",
     role: "Gestora Administrativa",
     specialty: "",
