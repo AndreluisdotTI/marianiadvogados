@@ -9,6 +9,7 @@ import lucas from "@/assets/lucas.png";
 import lazaro from "@/assets/lazaro.png";
 import adriano from "@/assets/adriano.png";
 import rebecaImg from "@/assets/rebeca.jpg";
+import thalles from "@/assets/thalles.jpg";
 
 const teamMembers = [
   {
